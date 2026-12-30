@@ -8,8 +8,8 @@ on:
 
 jobs:
   build:
-    env:  true
-    FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+    env: 
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
     runs-on: ubuntu-latest
 
